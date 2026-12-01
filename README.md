@@ -35,7 +35,7 @@ A buyer can pay with almost any token on almost any chain: SOL, BTC, ETH, TRX, U
 ### 🪙 Store tokens on X Layer
 Every Sotechy store has its own token, one token id per store on a single multi-token contract (`SotechyTokens`). Shoppers earn a store's token when an order is delivered, send it to friends by username, and spend it at the store.
 
-Every token change from every Sotechy order (earned, spent, sent, or taken back on a refund) is written to X Layer, however the order was paid, and Sotechy pays the gas. An order the circuits refund was never delivered, so it earns nothing. Tokens and receipts are on X Layer from **24 November 2026**.
+Every token change from every Sotechy order (earned, spent, sent, or taken back on a refund) is written to X Layer, however the order was paid, and Sotechy pays the gas. An order the circuits refund was never delivered, so it earns nothing.
 
 ### 🧾 Receipt NFTs
 Two kinds, both on X Layer. Neither can be sold or sent on, and neither holds amounts or personal data.
