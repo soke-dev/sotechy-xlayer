@@ -3,7 +3,7 @@
   <h1>Sotechy × X Layer</h1>
   <p><strong>The tokenized marketplace of verified stores, on X Layer: pay in USDT, earn store tokens, keep your receipt as an NFT, and let TapeOut circuits decide when your money moves.</strong></p>
   <p>
-    Live on the <a href="https://apps.apple.com/ng/app/sotechy/id6829889326">App Store</a>, Google Play and the <a href="https://sotechy.shop">web</a>
+    Live on the <a href="https://apps.apple.com/ng/app/sotechy/id6829889326">App Store</a>, <a href="https://play.google.com/store/apps/details?id=shop.sotechy.app">Google Play</a> and the <a href="https://sotechy.shop">web</a>
   </p>
   <p>
     Built for the <strong>X Layer Build X</strong> hackathon (TapeOut) ·
